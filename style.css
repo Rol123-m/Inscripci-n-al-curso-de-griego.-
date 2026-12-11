@@ -843,3 +843,18 @@
       opacity: 1;
       transform: translateY(0);
     }
+
+/* Identidad institucional y acabados editoriales */
+.institutional-banner{display:flex;align-items:center;justify-content:center;gap:22px;padding:22px clamp(18px,5vw,64px);background:#fff;border-top:1px solid #e8edf1;border-bottom:1px solid #e8edf1}
+.institutional-banner img{width:150px;height:76px;object-fit:contain;background:#fff}
+.institutional-banner p{margin:0;max-width:760px;color:#17324a;line-height:1.55}
+.institutional-banner strong{display:block;font-size:clamp(14px,1.7vw,18px)}
+.institutional-banner span{display:block;color:#64748b;font-size:14px;margin-top:4px}
+.footer-contact-line,.footer-partnership{margin:8px 0 0;font-size:13px;color:rgba(255,255,255,.82)}
+.footer-contact-line a{color:#f3d58b}
+.brand img{width:66px;height:54px;object-fit:contain;border-radius:0;background:#fff;padding:4px}
+.instructor-image{border-radius:24px!important;background:#fff;display:grid;place-items:center;padding:18px}
+.instructor-image img{object-fit:contain!important;max-width:100%;max-height:100%;border-radius:0!important}
+input,select,textarea,button{font:inherit}
+:focus-visible{outline:3px solid rgba(31,132,135,.42);outline-offset:3px}
+@media(max-width:650px){.institutional-banner{flex-direction:column;text-align:center;gap:12px}.institutional-banner img{width:132px;height:66px}}
