@@ -858,3 +858,29 @@
 input,select,textarea,button{font:inherit}
 :focus-visible{outline:3px solid rgba(31,132,135,.42);outline-offset:3px}
 @media(max-width:650px){.institutional-banner{flex-direction:column;text-align:center;gap:12px}.institutional-banner img{width:132px;height:66px}}
+
+
+/* Identidad institucional: dos emblemas oficiales, conservando sus proporciones */
+.brand{gap:15px}
+.brand-logos{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.brand .brand-logo{width:54px;height:54px;object-fit:contain;border-radius:12px;background:#fff;padding:4px;box-shadow:0 5px 18px rgba(0,0,0,.16)}
+.brand .ministry-logo{width:62px}
+.brand .seminary-logo{width:54px}
+.institutional-banner{gap:24px}
+.institutional-logos{display:flex;align-items:center;gap:16px;flex:0 0 auto}
+.institutional-logos img{width:112px;height:90px;object-fit:contain;background:#fff;padding:5px;border-radius:12px}
+.institutional-logos img+img{width:90px;height:90px}
+.impact-section{padding:72px 22px;background:linear-gradient(135deg,#f7f5ef,#eaf0f3);color:#17324a}
+.impact-intro{max-width:760px;margin:0 auto 30px;text-align:center}
+.impact-intro>span{display:inline-block;color:#b78a42;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.impact-intro h2{font:700 clamp(1.8rem,3vw,2.5rem)/1.15 'Playfair Display',serif;color:#102d49;margin:12px 0}
+.impact-intro p{max-width:680px;margin:auto;color:#5e7182}
+.impact-grid{width:min(1040px,100%);margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.impact-grid article{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:150px;padding:22px;background:#fff;border:1px solid #dfe7eb;border-radius:18px;box-shadow:0 12px 28px rgba(13,42,66,.08);text-align:center}
+.impact-grid strong{font:700 clamp(2.3rem,4vw,3.2rem)/1 'Playfair Display',serif;color:#a77b32}
+.impact-grid span{margin-top:12px;color:#304b62;font-weight:700;font-size:.94rem;line-height:1.45}
+.instructor-info h3{font-size:clamp(1.5rem,2.5vw,2rem)}
+.instructor-title{line-height:1.5}
+.accordion-item.active .accordion-content{max-height:460px}
+@media(max-width:768px){.brand{gap:9px}.brand .brand-logo{width:42px;height:42px;padding:3px}.brand .ministry-logo{width:48px}.brand .seminary-logo{width:42px}.brand h1{font-size:.92rem}.institutional-logos{gap:9px}.institutional-logos img{width:88px;height:72px}.institutional-logos img+img{width:72px;height:72px}.impact-section{padding:52px 18px}.impact-grid{grid-template-columns:1fr;gap:12px}.impact-grid article{min-height:115px}.impact-grid strong{font-size:2.4rem}}
+@media(max-width:480px){.brand .brand-logo{width:36px;height:36px}.brand .ministry-logo{width:41px}.brand .seminary-logo{width:36px}.brand h1{font-size:.82rem}.institutional-banner{flex-direction:column;text-align:center}.institutional-logos{justify-content:center}}
